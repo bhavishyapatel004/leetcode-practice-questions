@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0198-house-robber) |
+| [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -40,4 +41,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0198-house-robber](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0198-house-robber) |
+| [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
