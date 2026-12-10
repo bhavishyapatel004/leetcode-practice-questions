@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
 | [0509-fibonacci-number](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -55,10 +56,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1143-longest-common-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
