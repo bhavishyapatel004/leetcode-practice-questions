@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0014-longest-common-prefix) |
 | [0198-house-robber](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 ## Knapsack Problem
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0014-longest-common-prefix) |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
@@ -67,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
