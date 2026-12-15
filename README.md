@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0198-house-robber) |
+| [0238-product-of-array-except-self](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0238-product-of-array-except-self) |
 | [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 ## Knapsack Problem
 |  |
@@ -109,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0011-container-with-most-water) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
