@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
+| [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0330-patching-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0330-patching-array) |
 | [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 | [0561-array-partition](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0561-array-partition) |
+| [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
 ## Knapsack Problem
 |  |
 | ------- |
