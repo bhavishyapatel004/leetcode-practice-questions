@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
 | [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0198-house-robber](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0238-product-of-array-except-self) |
 | [0330-patching-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0330-patching-array) |
 | [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
@@ -135,5 +138,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
