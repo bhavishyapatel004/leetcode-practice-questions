@@ -8,14 +8,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
 | [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
+| [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
+| [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0210-course-schedule-ii) |
+| [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
@@ -129,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0561-array-partition) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
