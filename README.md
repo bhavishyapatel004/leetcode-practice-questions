@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0416-partition-equal-subset-sum) |
 | [0561-array-partition](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0561-array-partition) |
 | [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
+| [0704-binary-search](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0704-binary-search) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0704-binary-search](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0704-binary-search) |
 ## Linked List
 |  |
 | ------- |
