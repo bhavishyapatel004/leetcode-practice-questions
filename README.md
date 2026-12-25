@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0006-zigzag-conversion) |
 | [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0020-valid-parentheses) |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0234-palindrome-linked-list) |
 ## Greedy
 |  |
@@ -162,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0005-longest-palindromic-substring) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
