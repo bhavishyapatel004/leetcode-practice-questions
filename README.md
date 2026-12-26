@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0125-valid-palindrome) |
 | [0516-longest-palindromic-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1143-longest-common-subsequence) |
 ## Longest Common Subsequence
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0125-valid-palindrome) |
 | [0234-palindrome-linked-list](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0234-palindrome-linked-list) |
 ## Sorting
 |  |
