@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0565-array-nesting](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0565-array-nesting) |
 | [0704-binary-search](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0875-koko-eating-bananas) |
+| [1672-richest-customer-wealth](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1672-richest-customer-wealth) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/0200-number-of-islands) |
+| [1672-richest-customer-wealth](https://github.com/bhavishyapatel004/leetcode-practice-questions/tree/master/1672-richest-customer-wealth) |
 ## Sliding Window
 |  |
 | ------- |
